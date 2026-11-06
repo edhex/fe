@@ -1865,3 +1865,10 @@ section{scroll-margin-top:86px!important}
   .belief-summary strong{font-size:16px}
   .belief-detail{padding:0 42px 16px 57px}
 }
+
+/* Angela's optional awards disclosure inside the existing speaker card */
+.angela-awards{margin-top:12px}
+.angela-awards summary{cursor:pointer;font-weight:650}
+.angela-awards ul{padding-left:20px;margin:9px 0 0}
+.angela-awards li{margin-bottom:5px}
+.voice-card[data-voice="angela"] .voice-more a{display:inline-block;margin-top:12px}

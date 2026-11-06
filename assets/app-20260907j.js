@@ -115,7 +115,7 @@
   function activateVoice(card){
     voiceCards.forEach(function(c){c.classList.toggle('is-active',c===card);});
   }
-  const initialVoice=document.querySelector('.voice-card[data-voice="molly"]')||voiceCards[0];
+  const initialVoice=document.querySelector('.voice-card[data-voice="angela"]')||voiceCards[0];
   if(initialVoice) activateVoice(initialVoice);
   voiceCards.forEach(function(card){
     function toggle(){activateVoice(card);card.classList.toggle('open');}

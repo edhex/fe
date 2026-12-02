@@ -52,6 +52,27 @@
 .mobile-menu .mobile-menu-cta{min-height:44px!important;padding:10px 14px!important;font-size:14px!important;border-radius:10px!important;box-shadow:none!important}
 }
 @media(max-width:350px){.hero-actions .btn{font-size:12px!important;padding:9px 6px!important}}
+</style><style id="fe-mobile-width-fix">
+@media(max-width:720px){
+html,body{width:100%!important;max-width:100%!important;overflow-x:clip!important;margin-left:0!important;margin-right:0!important}
+*,*::before,*::after{box-sizing:border-box}
+main,main>section,.ticker,footer{max-width:100%!important;min-width:0!important}
+.wrap{width:calc(100% - 36px)!important;max-width:calc(100% - 36px)!important;min-width:0!important;margin-inline:auto!important;padding-inline:0!important}
+.hero-grid,.fe-ticket-grid,.guide-grid,.beliefs-layout,.question-wrap,.credibility-grid,.series-row{grid-template-columns:minmax(0,1fr)!important;min-width:0!important}
+.hero-grid>*,.fe-ticket-grid>*,.guide-grid>*,.beliefs-layout>*,.question-wrap>*,.section-head>*,.voice-grid>*,.hero-voices,.hero-voice-stage,.hero-voices-head{min-width:0!important;max-width:100%!important}
+.hero-copy,.hero-sub,.hero-parent-callout,.hero-voices-note{max-width:100%!important;overflow-wrap:break-word!important}
+.hero-facts{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;width:100%!important;max-width:100%!important;gap:0!important}
+.hero-facts>span{min-width:0!important;max-width:100%!important;white-space:normal!important;overflow-wrap:break-word!important}
+.hero-facts>span:last-child{grid-column:1/-1!important}
+.hero-actions{width:100%!important;max-width:100%!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.hero-actions>.btn{min-width:0!important;max-width:100%!important;width:100%!important}
+.hero-voice-stage{width:100%!important;overflow:hidden!important}
+.hero-voice-grid{width:100%!important;max-width:100%!important;min-width:0!important;overflow-x:auto!important;margin-inline:0!important;display:flex!important;scroll-snap-type:x mandatory!important}
+.hero-voice-grid>.hero-voice-card{flex:0 0 85%!important;min-width:0!important;max-width:85%!important;scroll-snap-align:start!important}
+.hero-voice-card img{max-width:100%!important}
+.hero-more-voices,.hero-more-voices-btn,.hero-more-copy{min-width:0!important;max-width:100%!important}
+img,video,svg{max-width:100%}
+}
 </style></head>
 <body>
 <a class="skip-link" href="#top">Skip to content</a>
